@@ -1,5 +1,7 @@
 # Collab Editor
 
+[![CodeQL](https://github.com/tahadeab/collab-editor/actions/workflows/codeql.yml/badge.svg)](https://github.com/tahadeab/collab-editor/actions/workflows/codeql.yml)
+
 **Collab Editor** is a modern real-time collaborative writing workspace built with **React**, **Vite**, **Firebase**, and the **Gemini AI** API. It lets multiple users write and edit documents simultaneously, keeps a history of every version, and helps you improve your text with an AI assistant — all in a clean, accessible interface with full dark-mode support.
 
 When Firebase credentials are not configured, the app automatically runs in a **self-contained local demo mode**: documents are stored in the browser and synchronized live across tabs, so the whole product is usable and demonstrable with zero configuration.
