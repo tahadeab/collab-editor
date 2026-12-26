@@ -1,5 +1,7 @@
 # Collab Editor
 
+[![CI](https://github.com/tahadeab/collab-editor/actions/workflows/ci.yml/badge.svg)](https://github.com/tahadeab/collab-editor/actions/workflows/ci.yml)
+
 [![Release](https://img.shields.io/github/v/release/tahadeab/collab-editor?style=flat&logo=github)](https://github.com/tahadeab/collab-editor/releases/latest)
 
 [![CodeQL](https://github.com/tahadeab/collab-editor/actions/workflows/codeql.yml/badge.svg)](https://github.com/tahadeab/collab-editor/actions/workflows/codeql.yml)
