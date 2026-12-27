@@ -8,7 +8,8 @@
         "build": "vite build",
         "preview": "vite preview",
         "lint": "eslint . --ext js,jsx --report-unused-disable-directives --max-warnings 0",
-        "format": "prettier --write \"src/**/*.{js,jsx}\""
+        "format": "prettier --write \"src/**/*.{js,jsx}\"",
+        "test": "node --test"
     },
     "dependencies": {
         "firebase": "^10.14.1",
