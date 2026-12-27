@@ -1,5 +1,7 @@
 # Collab Editor
 
+> 🧭 **Earlier AI project** on my Full-Stack portfolio account — my current AI Engineering work (LLMs, VLMs, on-device AI, agents & MCP) lives at **[github.com/tahadeab-ai](https://github.com/tahadeab-ai)**.
+
 [![CI](https://github.com/tahadeab/collab-editor/actions/workflows/ci.yml/badge.svg)](https://github.com/tahadeab/collab-editor/actions/workflows/ci.yml)
 
 [![Release](https://img.shields.io/github/v/release/tahadeab/collab-editor?style=flat&logo=github)](https://github.com/tahadeab/collab-editor/releases/latest)
